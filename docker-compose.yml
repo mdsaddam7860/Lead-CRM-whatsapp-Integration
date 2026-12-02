@@ -1,0 +1,19 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: leadcrm-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword123
+      MYSQL_DATABASE: lead
+      MYSQL_USER: lead-user
+      MYSQL_PASSWORD: Ad@12345678
+    ports:
+      - "3307:3306"
+    volumes:
+      - leadcrm_mysql_data:/var/lib/mysql
+      # Optional: uncomment the line below if you have an initial .sql dump to auto-import on first boot
+      # - ./database.sql:/docker-entrypoint-initdb.d/init.sql
+
+volumes:
+  leadcrm_mysql_data:

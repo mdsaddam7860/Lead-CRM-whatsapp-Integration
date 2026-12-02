@@ -1,0 +1,14 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Sitemap
+# Sitemap: https://yourdomain.com/sitemap.xml
+
+# Disallow admin/API routes from crawling
+Disallow: /api/
+Disallow: /_next/
+Disallow: /api/auth/
+Disallow: /api/crm/
+Disallow: /api/audit/
+Disallow: /api/search/

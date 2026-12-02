@@ -1,0 +1,25 @@
+{
+  "name": "LeadAdmin Portal – B2B Lead Generator & CRM",
+  "short_name": "LeadAdmin",
+  "description": "Full-stack B2B lead generation platform with Google Maps scraping, SEO audits, and telecalling CRM management.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "/lead-admin-portal-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/lead-crm-apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

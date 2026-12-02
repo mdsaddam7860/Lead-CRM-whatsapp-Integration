@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- Radar/Phone icon representing Lead CRM -->
+  <circle cx="256" cy="240" r="60" stroke="white" stroke-width="28" fill="none" opacity="0.9"/>
+  <path d="M256 180 L256 140" stroke="white" stroke-width="22" stroke-linecap="round"/>
+  <path d="M316 240 L356 240" stroke="white" stroke-width="22" stroke-linecap="round"/>
+  <path d="M256 300 L256 340" stroke="white" stroke-width="22" stroke-linecap="round"/>
+  <path d="M196 240 L156 240" stroke="white" stroke-width="22" stroke-linecap="round"/>
+  <!-- Scanning arc lines -->
+  <path d="M180 164 A120 120 0 0 1 332 164" stroke="white" stroke-width="16" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <path d="M150 130 A170 170 0 0 1 362 130" stroke="white" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <!-- L text for Lead -->
+  <text x="256" y="415" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="80" fill="white" opacity="0.95">LEAD</text>
+</svg>
